@@ -1,5 +1,18 @@
 # Photo web 1.2 — Brave sur macOS
 
+[View project on my website →](https://jacoballen.ca/en/projects/sitetophoto/)
+
+<a href="https://jacoballen.ca/en/projects/sitetophoto/"><img src="https://jacoballen.ca/assets/projects/sitetophoto/interface-reglages.png" alt="Photo web extension settings: capture grouping, folder and keyboard shortcut" width="900"></a>
+
+*Photo web settings, captured from the extension.*
+
+<details>
+<summary>More screenshots</summary>
+
+<a href="https://jacoballen.ca/en/projects/sitetophoto/"><img src="https://jacoballen.ca/assets/projects/sitetophoto/capture-portfolio.png" alt="Full-page capture of Jacob Allen’s website made with Photo web" width="900"></a>
+
+</details>
+
 Un clic sur l’appareil photo ou **F8** capture toute la page en PNG. Les captures sont enregistrées directement dans **Documents / Photo web / site - date_heure**, regroupées par périodes de **cinq minutes**. Chaque image porte le domaine, le chemin, la date et l’heure.
 
 ## Activer la correction
