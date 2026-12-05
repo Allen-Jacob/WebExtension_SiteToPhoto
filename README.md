@@ -1,5 +1,13 @@
 # Photo web 1.2 — Brave sur macOS
 
+## Télécharger la version prête à utiliser
+
+**[Télécharger SiteToPhoto (.zip)](https://github.com/Allen-Jacob/WebExtension_SiteToPhoto/releases/latest/download/SiteToPhoto-Brave-macOS.zip)** · [Notes de version](https://github.com/Allen-Jacob/WebExtension_SiteToPhoto/releases/tag/v1.2.0)
+
+Décompresse le ZIP et garde le dossier à un emplacement définitif. Dans Terminal, ouvre ce dossier puis lance `python3 native/install.py`. Dans `brave://extensions`, active le mode développeur et charge ce même dossier comme extension non empaquetée. Relance le script si tu déplaces le dossier.
+
+Le fichier `SHA256SUMS.txt` de la release permet de vérifier le téléchargement avec `shasum -a 256 -c SHA256SUMS.txt`. Les archives « Source code » de GitHub restent disponibles pour le développement.
+
 [View project on my website →](https://jacoballen.ca/en/projects/sitetophoto/)
 
 <a href="https://jacoballen.ca/en/projects/sitetophoto/"><img src="https://jacoballen.ca/assets/projects/sitetophoto/interface-reglages.png" alt="Photo web extension settings: capture grouping, folder and keyboard shortcut" width="900"></a>
